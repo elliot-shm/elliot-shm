@@ -20,3 +20,11 @@
 > **Currently building:** **Shimmy** — impact-focused community and social infrastructure.
 
 **Featured:** [Shimmy Website](https://shimmyapp.com/) · [Download the App](https://shimmyapp.com/download)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg">
+    <img src="./dist/github-snake.svg" width="100%" alt="Contribution graph snake animation" />
+  </picture>
+</p>
