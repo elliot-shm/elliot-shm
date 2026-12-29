@@ -15,16 +15,8 @@
 
 > **Currently building:** <font color="#FF8600">Shimmy</font> — impact-focused community and social infrastructure.
 
-**Featured:** [GitHub Pages](https://elliot-shm.github.io/) · [Pages repository](https://github.com/elliot-shm/elliot-shm.github.io)
+**Featured:** [Shimmy Website](https://shimmyapp.com/) · [Download the App](https://shimmyapp.com/download)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=elliot-shm&amp;show_icons=true&amp;bg_color=140D1E&amp;title_color=FF8600&amp;icon_color=754897&amp;text_color=F5F0FA&amp;border_color=754897">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=elliot-shm&amp;show_icons=true&amp;bg_color=FAF7FC&amp;title_color=FF8600&amp;icon_color=754897&amp;text_color=241733&amp;border_color=754897">
-  <img src="https://github-readme-stats.vercel.app/api?username=elliot-shm&amp;show_icons=true&amp;bg_color=FAF7FC&amp;title_color=FF8600&amp;icon_color=754897&amp;text_color=241733&amp;border_color=754897" alt="Elliot's GitHub stats" width="400">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg">
-  <img src="./dist/github-snake.svg" alt="Contribution graph snake animation">
-</picture>
+  <source media="(prefers-color-scheme: light)" srcset="
